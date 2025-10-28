@@ -5,5 +5,5 @@
 * first time
 * change 1
 * change 2
-* change 3
+* let's change this line too
 * let's check where merge conflict happens
